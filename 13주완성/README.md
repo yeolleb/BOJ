@@ -39,7 +39,7 @@
 ### 2. 격자 안에서 밀고 당기기
 핵심: 한 줄을 1차원 배열로 꺼내서 회전시킨 뒤 다시 넣기
 
-- [ ] **필수** [16926 배열 돌리기 1](https://acmicpc.net/problem/16926)
+- [x] **필수** [16926 배열 돌리기 1](https://acmicpc.net/problem/16926)
 - [ ] **필수** [14891 톱니바퀴](https://acmicpc.net/problem/14891)
 - [ ] 복습 [20055 컨베이어 벨트 위의 로봇](https://acmicpc.net/problem/20055)
 
