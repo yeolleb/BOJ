@@ -46,7 +46,7 @@
 ### 3. 격자 안에서 터지고 떨어지는 경우
 핵심: 탐색, 제거, 중력을 각각 함수로 나누고 변화가 없을 때까지 반복하기
 
-- [ ] **필수** [11559 Puyo Puyo](https://acmicpc.net/problem/11559)
+- [x] **필수** [11559 Puyo Puyo](https://acmicpc.net/problem/11559)
 - [ ] 복습 [12100 2048 (Easy)](https://acmicpc.net/problem/12100)
 
 ### 4. 격자 안에서 단일 객체를 이동
